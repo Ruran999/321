@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+lab10/journal.json
+lab10/journal.json.tmp
